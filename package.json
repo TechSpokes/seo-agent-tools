@@ -16,7 +16,7 @@
     "release:verify-assets": "node scripts/verify-release-assets.mjs"
   },
   "devDependencies": {
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "ajv-formats": "^3.0.1",
     "markdown-it": "^15.0.3",
     "yaml": "^2.9.0"
